@@ -5,7 +5,7 @@ Having a Online Bookstore is an important thing for authors so they can publish 
 # Actors/ Roles
 * Author: A book writer that writes and publishes his books.
 * Costumers: A person that is interested in borrowing or buying books from the website.
-* delivery: A person that delivers purchased books.
+* Delivery: A person that delivers purchased books.
 
 # Functional Requirements
 
@@ -13,4 +13,5 @@ Having a Online Bookstore is an important thing for authors so they can publish 
 1. The website shall have a clear and good design for showing books clearly.
 1. The website shall have an add to cart option for costumers to add books they want to purchase.
 1. The website shall provide safe paying options.
+
  
