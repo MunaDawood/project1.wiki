@@ -24,4 +24,9 @@ Having a Online Bookstore is an important thing for authors so they can publish 
 
 # Constraints
 
+1. Able to support PC, Mac platforms and all web browsers.
+1. Costs for the website development should be in a specific budget.
+1. Development must comply with the constrains of the WordPress platform.
+1. Have compatibility with existing WordPress themes.
+
 # Assumptions 
