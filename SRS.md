@@ -28,8 +28,8 @@ Having a Online Bookstore is an important thing for authors so they can publish 
 1. The system should be light and run smoothly.
 1. The order shall be confirmed in order for the payment to be completed
 1. Customers must log in to be able to purchase or borrow books authors shall log in to be able to publish books
+1. The system shall use a secure connection to connect with the credit/debit card processing system
 
-The system shall use a secure connection to connect with the credit/debit card processing system
 # Constraints
 
 1. Able to support PC ,android ,mac and all web browsers.
@@ -38,3 +38,7 @@ The system shall use a secure connection to connect with the credit/debit card p
 1. Have compatibility with existing WordPress themes.
 
 # Assumptions 
+1. customers prefer the convenience of online shopping over traditional brick-and-mortar stores
+1. customers are willing to pay shipping costs for physical books
+1. there is demand for digital book formats
+1. effective marketing strategies will drive traffic to the online store and that there is a reliable supply chain for book inventory.
