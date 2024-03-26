@@ -21,7 +21,15 @@ Having a Online Bookstore is an important thing for authors so they can publish 
 1. The website shall provide a reviews section to the costumers to give their feedback.
 
 # Quality Attributes 
+1. The website shall have an intuitive navigation for easy exploration of the portfolio and related content.
+1. The website shall have a clear and concise presentation of information for potential clients.
+1. System login/logout shall take less than 5 seconds
+1. The system shall run properly on all browsers.
+1. The system should be light and run smoothly.
+1. The order shall be confirmed in order for the payment to be completed
+1. Customers must log in to be able to purchase or borrow books authors shall log in to be able to publish books
 
+The system shall use a secure connection to connect with the credit/debit card processing system
 # Constraints
 
 1. Able to support PC ,android ,mac and all web browsers.
