@@ -1,3 +1,2 @@
-# Introduction 
+Welcome to the Online Bookstore wiki!
 
-Having a online bookstore is an important thing for authors so they can publish there own books and attract the people who that have interest in reading books, the main propose is to make the clients time more valuable so rather than going to the bookstore they can open the website any time they want and borrow or buy any book at any time. while carefully curating the website and view the books professionally and interacting with readers to help  
