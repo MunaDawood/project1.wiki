@@ -16,3 +16,4 @@ Having a Online Bookstore is an important thing for authors so they can publish 
 1. The website shall provide secure paying options.
 1. The website shall view the shipping status of orders they have placed.
 1. The website shall allow the costumer to view ways of contacting the store.
+1. The website shall provide a reviews section to the costumers to give their feedback.
