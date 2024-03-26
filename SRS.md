@@ -9,6 +9,8 @@ Having a Online Bookstore is an important thing for authors so they can publish 
 
 # Functional Requirements
 
+1. The website shall allow registered user to log in to their account.
+1. The website shall allow a non-registered user to create an account.
 1. The website shall have a search button for users to search books by author, title or price.
 1. The website shall have a clear and good design for showing books clearly.
 1. The website shall have an add to shopping cart option for costumers to add books they want to purchase.
