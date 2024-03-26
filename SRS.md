@@ -3,9 +3,14 @@
 Having a Online Bookstore is an important thing for authors so they can publish there own books and attract the people that have interest in reading books, the main propose is to make the costumers time more valuable so rather than going to the bookstore they can open the website any time they want and browse, borrow or buy any book at any time. While carefully organizing the website content and representing the books professionally and interacting with readers to help writers excel in their books. This project design and implement a website using WordPress.
 
 # Actors/ Roles
-* Authors: 
-* Costumers:
+* Author: A book writer that writes and publishes his books.
+* Costumers: A person that is interested in borrowing or buying books from the website.
+* delivery: A person that delivers purchased books.
 
 # Functional Requirements
 
+1. The website shall have a search button for users to search books by author, title or price.
+1. The website shall have a clear and good design for showing books clearly.
+1. The website shall have an add to cart option for costumers to add books they want to purchase.
+1. The website shall provide safe paying options.
  
