@@ -27,3 +27,5 @@ Having a Online Bookstore is an important thing for authors so they can publish 
 1.
 1.
 1.
+
+# Assumptions 
