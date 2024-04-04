@@ -4,7 +4,7 @@ Having a Online Bookstore is an important thing for authors so they can publish 
 
 # Actors/ Roles
 * Author: A book writer that writes and publishes his books.
-* Costumer: A person that is interested in borrowing or buying books from the website.
+* Customer: A person that is interested in borrowing or buying books from the website.
 
 # Functional Requirements
 
@@ -12,11 +12,11 @@ Having a Online Bookstore is an important thing for authors so they can publish 
 1. The website shall allow a non-registered user to create an account.
 1. The website shall have a search button for users to search books by author, title or price.
 1. The website shall have a clear and good design for showing books clearly.
-1. The website shall have an add to shopping cart option for costumers to add books they want to purchase.
-1. The website shall allow the costumer to purchase books that are in their shopping cart.
+1. The website shall have an add to shopping cart option for customers to add books they want to purchase.
+1. The website shall allow the customer to purchase books that are in their shopping cart.
 1. The website shall provide secure paying options.
 1. The website shall view the shipping status of orders they have placed.
-1. The website shall allow the costumer to view ways of contacting the store.
+1. The website shall allow the customer to view ways of contacting the store.
 1. The website shall provide a reviews section to the costumers to give their feedback.
 
 # Quality Attributes 
