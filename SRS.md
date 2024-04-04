@@ -1,16 +1,16 @@
 # Introduction 
 
-Having a Online Bookstore is an important thing for authors so they can publish there own books and attract the people that have interest in reading books, the main propose is to make the customers time more valuable so rather than going to the bookstore they can open the website any time they want and browse, borrow or buy any book at any time. While carefully organizing the website content and representing the books professionally and interacting with readers to help writers excel in their books. This project design and implement a website using WordPress.
+Having a Online Bookstore is an important thing for authers so they can publish there own books and attract the people that have interest in reading books, the main propose is to make the customers time more valuable so rather than going to the bookstore they can open the website any time they want and browse, borrow or buy any book at any time. While carefully organizing the website content and representing the books professionally and interacting with readers to help writers excel in their books. This project design and implement a website using WordPress.
 
 # Actors/ Roles
-* Author: A book writer that writes and publishes his books.
+* Auther: A book writer that writes and publishes his books.
 * Customer: A person that is interested in borrowing or buying books from the website.
 
 # Functional Requirements
 
 1. The website shall allow registered user to log in to their account.
 1. The website shall allow a non-registered user to create an account.
-1. The website shall have a search button for users to search books by author, title or price.
+1. The website shall have a search button for users to search books by auther, title or price.
 1. The website shall have a clear and good design for showing books clearly.
 1. The website shall have an add to shopping cart option for customers to add books they want to purchase.
 1. The website shall allow the customer to purchase books that are in their shopping cart.
@@ -26,7 +26,7 @@ Having a Online Bookstore is an important thing for authors so they can publish 
 1. The system shall run properly on all browsers.
 1. The system should be light and run smoothly.
 1. The order shall be confirmed in order for the payment to be completed
-1. Customers must log in to be able to purchase or borrow books authors shall log in to be able to publish books
+1. Customers must log in to be able to purchase or borrow books authers shall log in to be able to publish books
 1. The system shall use a secure connection to connect with the credit/debit card processing system
 
 # Constraints
