@@ -7,12 +7,16 @@ Having a Online Bookstore is an important thing for authors so they can publish 
 * Customer: A person that is interested in borrowing or buying books from the website.
 
 # Context Diagram
+
 ![](https://github.com/MunaDawood/project1/blob/main/Screenshot%202024-04-04%20210845.png)
+
 # Use case Diagram
+
 ![](https://github.com/MunaDawood/project1/blob/main/Screenshot_3.png)
+
 Title: Online Book Store Use Case Description
 # use case description
-Actor:
+**Actor:**
 - Customer: An individual who wants to purchase books online.
 -Author :An individual who writes and publishes books.
 
@@ -72,6 +76,9 @@ Actor:
 - Expanded reach: The online platform allows the book store to reach a broader audience beyond its physical location.
 - Enhanced customer experience: Features such as personalized recommendations, easy browsing, and secure payment options improve customer satisfaction and retention.
 - Data-driven insights: The platform collects data on customer preferences, purchasing behavior, and trends, enabling the book store to optimize inventory, marketing strategies, and user experience.
+
+# Functional Requirements 
+
 1. The website shall allow registered user to log in to their account.
 1. The website shall allow a non-registered user to create an account.
 1. The website shall have a search button for users to search books by author, title or price.
@@ -84,6 +91,7 @@ Actor:
 1. The website shall provide a reviews section to the costumers to give their feedback.
 
 # Quality Attributes 
+
 1. The website shall have an intuitive navigation for easy exploration of the portfolio and related content.
 1. The website shall have a clear and concise presentation of information for potential clients.
 1. System login/logout shall take less than 5 seconds
@@ -101,6 +109,7 @@ Actor:
 1. Have compatibility with existing WordPress themes.
 
 # Assumptions 
+
 1. customers prefer the convenience of online shopping over traditional brick-and-mortar stores
 1. customers are willing to pay shipping costs for physical books
 1. there is demand for digital book formats
