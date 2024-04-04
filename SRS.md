@@ -9,7 +9,6 @@ Having a Online Bookstore is an important thing for authors so they can publish 
 # Context Diagram
 ![](https://github.com/MunaDawood/project1/blob/main/Screenshot%202024-04-04%20210845.png)
 # Use case Diagram
-https://github.com/MunaDawood/project1/blob/main/Screenshot_3.png# Functional Requirements
 
 1. The website shall allow registered user to log in to their account.
 1. The website shall allow a non-registered user to create an account.
