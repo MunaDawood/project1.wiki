@@ -6,6 +6,9 @@ Having a Online Bookstore is an important thing for authors so they can publish 
 * Author: A book writer that writes and publishes his books.
 * Customer: A person that is interested in borrowing or buying books from the website.
 
+# Context Diagram
+![](https://github.com/MunaDawood/project1/blob/main/Screenshot%202024-04-04%20210845.png)
+
 # Functional Requirements
 
 1. The website shall allow registered user to log in to their account.
