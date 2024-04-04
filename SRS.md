@@ -11,7 +11,7 @@ Having a Online Bookstore is an important thing for authors so they can publish 
 # Use case Diagram
 ![](https://github.com/MunaDawood/project1/blob/main/Screenshot_3.png)
 Title: Online Book Store Use Case Description
-#use case description
+# use case description
 Actor:
 - Customer: An individual who wants to purchase books online.
 -Author :An individual who writes and publishes books.
