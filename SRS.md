@@ -24,8 +24,7 @@ Having a Online Bookstore is an important thing for authors so they can publish 
 ![](https://github.com/MunaDawood/project1/blob/main/Screenshot%202024-04-04%20210845.png)
 
 # Use case Diagram
-
-![](https://github.com/MunaDawood/project1/blob/main/Screenshot_3.png)
+![](https://github.com/MunaDawood/project1/blob/main/UseCase.jpg)
 
 # Use case description
 ![](https://github.com/MunaDawood/project1/blob/main/Desc.png)
