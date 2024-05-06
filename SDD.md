@@ -1,3 +1,16 @@
+# Introduction
+*  Purpose:
+* Scope:
+
+# System Architecture
+* Overview:
+* Components:
+* Interactions: 
+
+# Design patterns and principles
+* Design Patterns:
+* Principles:
+
 # ERD 
 ![](https://github.com/MunaDawood/project1/blob/main/SDD_ERD.jpg)
 
