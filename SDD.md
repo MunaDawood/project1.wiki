@@ -22,3 +22,11 @@
 
 # Component Diagram
 ![](https://github.com/MunaDawood/project1/blob/main/Screenshot_8.png)
+
+# User Interface 
+![](https://github.com/MunaDawood/project1/blob/main/BS1.png)
+![](https://github.com/MunaDawood/project1/blob/main/BS2.png)
+![](https://github.com/MunaDawood/project1/blob/main/BS3.png)
+![](https://github.com/MunaDawood/project1/blob/main/BS4.png)
+![](https://github.com/MunaDawood/project1/blob/main/BS5.png)
+![](https://github.com/MunaDawood/project1/blob/main/BS6.png)
