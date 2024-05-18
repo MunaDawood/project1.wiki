@@ -1,3 +1,11 @@
+1. [Introduction](#Introduction)
+2. [System Architecture](#System-Architecture)
+3. [Data Design](#Data-Design)
+4. [Design patterns and principles](#Design-patterns-and-principles)
+5. [User Interface Design](#User-Interface-Design)
+5. [Use case description](#Use-case-description)
+7. [Dependencies](#Dependencies)
+
 # Introduction
 *  Purpose:
 * Scope:
