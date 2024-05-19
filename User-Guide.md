@@ -27,7 +27,7 @@
 *
 *
 
-# Support and Contact Information:
+# Support and Contact Information
 *
 *
 
