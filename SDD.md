@@ -16,7 +16,7 @@ The scope of an online bookstore includes offering a diverse range of books acro
 * Overview: An online bookstore is a digital platform offering a wide range of books in various genres and formats, including physical copies, e-books. It provides 24/7 shopping convenience, personalized recommendations, and customer reviews. Key features include secure payment options, user-friendly interfaces, efficient order fulfillment, and home delivery. Digital marketing and data analytics are used to attract and understand customers. Additional services may include pre-orders, exclusive editions, author events, and robust customer support, all aimed at making book purchasing accessible, convenient, and enjoyable.
 
 ## Component Diagram
-![image](https://github.com/MunaDawood/project1/assets/163287310/ffb9e8c7-17fb-4abb-9bd0-170dbc540ab2)
+![image](https://github.com/MunaDawood/project1/assets/163287310/fe0fe660-cfbc-4b25-a651-8b0478dceda3)
 
 ## Class Diagram
 ![](https://github.com/MunaDawood/project1/blob/main/SDD_classDiagram.png)
