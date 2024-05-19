@@ -24,8 +24,7 @@ An online bookstore is a digital platform offering a wide range of books in vari
 * Interactions: 
 
 ## Sequence Diagram
-![](https://github.com/MunaDawood/project1/blob/main/SDD_seqdiagram.png)
-
+![image](https://github.com/MunaDawood/project1/assets/163287310/5c33cb30-c5fc-44b0-a426-ce2d4d525dbb)
 
 
 # Design patterns and principles
