@@ -10,10 +10,9 @@
 *  Purpose:
 The purpose of online book shopping is to provide consumers (customers)with convenient 24/7 access to a wide selection of books, personalized recommendations, cost savings through discounts and deals, and the ease of home delivery. For sellers (authors), it expands market reach, reduces overhead costs, and offers valuable data insights and marketing opportunities. The publishing industry benefits from increased sales, direct consumer feedback, and more sustainable practices through digital formats. Overall, online book shopping enhances the book-buying experience while supporting business growth and efficiency.
 * Scope:
-
+The scope of an online bookstore includes offering a diverse range of books across various genres and formats, such as physical copies, e-books, to a global audience. It encompasses features like user-friendly browsing, personalized recommendations, customer reviews, secure payment processing, and efficient order fulfillment with home delivery.  The scope also covers customer support services and integration with external services like payment gateways and shipping providers to ensure a seamless shopping experience.
 # System Architecture
 * Overview:
-* Components:
 * Interactions: 
 
 ## Class Diagram
