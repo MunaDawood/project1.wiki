@@ -22,7 +22,7 @@
 ![](https://github.com/MunaDawood/project1/blob/main/SDD_seqdiagram.png)
 
 ## Component Diagram
-![](https://github.com/MunaDawood/project1/blob/main/Screenshot_8.png)
+![image](https://github.com/MunaDawood/project1/assets/163287310/ffb9e8c7-17fb-4abb-9bd0-170dbc540ab2)
 
 # Design patterns and principles
 * Design Patterns:
