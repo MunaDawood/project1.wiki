@@ -47,6 +47,9 @@ Curate a diverse and high-quality selection of books to cater to different inter
 ![](https://github.com/MunaDawood/project1/blob/main/SDD_ERD.jpg)
 
 # User Interface Design
+## Wireframe 
+![](https://github.com/MunaDawood/project1/blob/main/SDD_wireframe.png)
+## User Interface
 ![](https://github.com/MunaDawood/project1/blob/main/BS1.png)
 ![](https://github.com/MunaDawood/project1/blob/main/BS2.png)
 ![](https://github.com/MunaDawood/project1/blob/main/BS3.png)
