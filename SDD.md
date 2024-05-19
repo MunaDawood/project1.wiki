@@ -13,21 +13,36 @@ The purpose of online book shopping is to provide consumers (customers)with conv
 The scope of an online bookstore includes offering a diverse range of books across various genres and formats, such as physical copies, e-books, to a global audience. It encompasses features like user-friendly browsing, personalized recommendations, customer reviews, secure payment processing, and efficient order fulfillment with home delivery.  The scope also covers customer support services and integration with external services like payment gateways and shipping providers to ensure a seamless shopping experience.
 # System Architecture
 * Overview:
-* Interactions: 
-
-## Class Diagram
-![](https://github.com/MunaDawood/project1/blob/main/SDD_classDiagram.png)
-
-## Sequence Diagram
-![](https://github.com/MunaDawood/project1/blob/main/SDD_seqdiagram.png)
+An online bookstore is a digital platform offering a wide range of books in various genres and formats, including physical copies, e-books. It provides 24/7 shopping convenience, personalized recommendations, and customer reviews. Key features include secure payment options, user-friendly interfaces, efficient order fulfillment, and home delivery. Digital marketing and data analytics are used to attract and understand customers. Additional services may include pre-orders, exclusive editions, author events, and robust customer support, all aimed at making book purchasing accessible, convenient, and enjoyable.
 
 ## Component Diagram
 ![image](https://github.com/MunaDawood/project1/assets/163287310/ffb9e8c7-17fb-4abb-9bd0-170dbc540ab2)
 
+## Class Diagram
+![](https://github.com/MunaDawood/project1/blob/main/SDD_classDiagram.png)
+
+* Interactions: 
+
+## Sequence Diagram
+![](https://github.com/MunaDawood/project1/blob/main/SDD_seqdiagram.png)
+
+
+
 # Design patterns and principles
 * Design Patterns:
-* Principles:
+1. Model-View-Controller (MVC)
+Purpose: Separates the application into three interconnected components, promoting organized code and separation of concerns.
 
+1. Repository Pattern
+Purpose: Provides a centralized, consistent way to access data from various sources (e.g., databases, web services).
+
+* Principles:
+1. Accessibility:
+Make sure the website is responsive and functional.
+1. User-Centric Design:
+Prioritize user experience by designing intuitive interfaces and navigation structures that make it easy for customers to find and purchase books.
+1. Content Quality and Curation:
+Curate a diverse and high-quality selection of books to cater to different interests, preferences.
 # Data Design
 ## ERD 
 ![](https://github.com/MunaDawood/project1/blob/main/SDD_ERD.jpg)
