@@ -123,7 +123,7 @@ Dedicated Support Page: Create a dedicated page on your app specifically for cus
 **Book Clubs**: Facilitate virtual book clubs for users to join discussions and connect with fellow book lovers.
 **Author Q&A Sessions**: Host live chats or Q&A sessions with authors to engage users and provide insights into their books and writing process.
 
-Glossary:
+# Glossary
 Definitions of key terms and acronyms used in the user guide:
 **Streamlined Interface**: Design a clean and intuitive interface optimized for mobile devices. Utilize native app design patterns and navigation gestures familiar to mobile users to ensure ease of use.
 **Efficient Search and Filters**: Implement a robust search functionality with autocomplete suggestions and filters to help users find books quickly. Consider integrating voice search for added convenience.
