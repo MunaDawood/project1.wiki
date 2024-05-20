@@ -9,6 +9,7 @@
  The target audience for our online bookstore includes book enthusiasts of all ages, ranging from casual readers to avid bibliophiles, looking for a convenient way to purchase books. Prerequisites for using the bookstore include basic internet browsing skills, access to an email account for account creation and communication, and a valid payment method for completing purchases. No advanced technical knowledge is required, making it accessible to everyone with a desire to explore and buy books online.
 
 # User Interface Overview
+![image](https://github.com/MunaDawood/project1/assets/163287310/4bd98f5f-0f0a-4e80-a022-3a3abf928188)
 
 # Features and Functionality 
 *
