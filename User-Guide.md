@@ -71,17 +71,41 @@ shopping cart buttons allow customer to go to this page
 
 ![image](https://github.com/MunaDawood/project1/assets/163287310/1a903b25-f8f6-450e-b29e-b0964a5338e6)
 
-* How to borrow a book or know more about an author?
+- you can also edit the shopping cart using this button 
 
-press this button to take you to a page to borrow it
+![](https://github.com/MunaDawood/project1/blob/main/Screenshot%202024-05-20%20195303.png)
+
+* How to borrow a book or know more about an author of a selected book?
+
+- press this button to take you to a page to borrow it
 
 ![](https://github.com/MunaDawood/project1/blob/main/Screenshot%202024-05-20%20195153.png)
 
-Read more about an author an get more from his books using this button
+- Read more about an author and get more from his books using this button
 
 ![](https://github.com/MunaDawood/project1/blob/main/Screenshot%202024-05-20%20195218.png)
 
-###
+* How save books and where to them in your saved books list?
+
+- press this button to save any book you want
+
+![](https://github.com/MunaDawood/project1/blob/main/Screenshot%202024-05-20%20201656.png)
+
+- then press here go to this page to find and browse them
+
+![](https://github.com/MunaDawood/project1/blob/main/Screenshot%202024-05-20%20195548.png)
+
+* How to go to your profile page?
+
+-press this button and then you can edit and see all your profile info 
+
+![](https://github.com/MunaDawood/project1/blob/main/Screenshot%202024-05-20%20195458.png)
+
+* How to go to the setting?
+
+- press this button then you can press on any option you want
+
+![](https://github.com/MunaDawood/project1/blob/main/Screenshot%202024-05-20%20195431.png) 
 
 # Data Input and Output
 
