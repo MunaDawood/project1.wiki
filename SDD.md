@@ -57,6 +57,9 @@ Curate a diverse and high-quality selection of books to cater to different inter
 ![](https://github.com/MunaDawood/project1/blob/main/BS4.png)
 ![](https://github.com/MunaDawood/project1/blob/main/BS5.png)
 ![](https://github.com/MunaDawood/project1/blob/main/BS6.png)
+![](https://github.com/MunaDawood/project1/blob/main/BS9.png)
+![](https://github.com/MunaDawood/project1/blob/main/BS8.png)
+![](https://github.com/MunaDawood/project1/blob/main/BS7.png)
 
 # Dependencies 
 #### External Libraries:
