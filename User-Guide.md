@@ -4,9 +4,10 @@
 3. [Features and Functionality](#Features-and-Functionality)
 4. [Data Input and Output](#Data-Input-and-Output)
 5. [Troubleshooting and FAQs](#Troubleshooting-and-FAQs)
-6. [User Permissions and Security](#User-Permissions-and-Security)
-7. [Support and Contact Information](#Support-and-Contact-Information)
-8. [Glossary of terms](#Glossary-of-terms)
+6. [Tips and best practices](#Tips-and-best-practices)
+7. [User Permissions and Security](#User-Permissions-and-Security)
+8. [Support and Contact Information](#Support-and-Contact-Information)
+9. [Glossary of terms](#Glossary-of-terms)
 
 # Introduction
 * Overview of the software:  
