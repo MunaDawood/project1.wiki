@@ -50,26 +50,39 @@ shopping cart buttons allow customer to go to this page
 
 * How to Sign in or create an account?
 ![image](https://github.com/MunaDawood/project1/assets/163287310/fd062b0e-c44e-4122-be7e-59209271db4e)
+
 ![image](https://github.com/MunaDawood/project1/assets/163287310/ecf2d3a4-501b-44ed-b1c2-e582deec3e43)
+
 ![image](https://github.com/MunaDawood/project1/assets/163287310/a0d00f53-f05a-4d46-a2b1-7484be269cf4)
+
 ![image](https://github.com/MunaDawood/project1/assets/163287310/4d876075-359b-4c60-9bce-8ec85cd1a1c6)
+
 ![image](https://github.com/MunaDawood/project1/assets/163287310/e1ba06a3-6f5a-4c3f-a80f-3fef0a2446da)
+
 ![image](https://github.com/MunaDawood/project1/assets/163287310/1fa1fc7c-fb09-4012-a17d-4dc1dad72798)
+
 ![image](https://github.com/MunaDawood/project1/assets/163287310/7756ec53-c0cf-42c9-a6b8-88026975b008)
+
 ![image](https://github.com/MunaDawood/project1/assets/163287310/67e27e4b-c92b-4191-9c22-632327855d8a)
 
 * How to purchase a book? 
 ![image](https://github.com/MunaDawood/project1/assets/163287310/6d5d6ef4-8b11-40bc-ade8-b341e1376047)
+
 ![image](https://github.com/MunaDawood/project1/assets/163287310/0e2c93cf-8512-461f-b528-4950448f2714)
+
 ![image](https://github.com/MunaDawood/project1/assets/163287310/09b55806-a8af-4e76-9208-34325e4f4e1e)
+
 ![image](https://github.com/MunaDawood/project1/assets/163287310/f5ea3403-48ad-464c-9825-3cd86e643533)
+
 ![image](https://github.com/MunaDawood/project1/assets/163287310/3618edea-ea51-4b42-b6f3-bb02236e7669)
+
 ![image](https://github.com/MunaDawood/project1/assets/163287310/1a903b25-f8f6-450e-b29e-b0964a5338e6)
 
 - you can also edit the shopping cart using this button 
 ![](https://github.com/MunaDawood/project1/blob/main/Screenshot%202024-05-20%20195303.png)
 
 * How to borrow a book or know more about an author of a selected book?
+
 press this button to take you to a page to borrow it
 ![](https://github.com/MunaDawood/project1/blob/main/Screenshot%202024-05-20%20195153.png)
 
@@ -77,6 +90,7 @@ Read more about an author and get more from his books using this button
 ![](https://github.com/MunaDawood/project1/blob/main/Screenshot%202024-05-20%20195218.png)
 
 * How save books and where to them in your saved books list?
+
 press this button to save any book you want
 ![](https://github.com/MunaDawood/project1/blob/main/Screenshot%202024-05-20%20201656.png)
 
