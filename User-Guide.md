@@ -14,14 +14,29 @@ Description of the main interface elements:
 
 
 ![image](https://github.com/MunaDawood/project1/assets/163287310/abd1e6bb-48c1-4ef9-ad2a-0c8f36a5a1b9)
+![image](https://github.com/MunaDawood/project1/assets/163287310/bbbf2054-0ae8-4fb2-87f8-82a1be55791b)
+![image](https://github.com/MunaDawood/project1/assets/163287310/5fcea799-b41a-4c14-a618-0b6021241b20)
+![image](https://github.com/MunaDawood/project1/assets/163287310/1f9a2a78-014b-47ac-85f6-3f73e26c8131)
 
 The mobile app interface for a book-reading or shopping platform features a personalized welcome message and a search bar at the top, allowing users to find specific books. Below, genre tabs like "Novel," "Science," "Romance," and "History" enable quick browsing, with the "Novel" tab currently selected. The main section showcases book recommendations with visible titles such as "It Ends With Us" and "The Midnight Library." A "Recently Viewed" section displays previously accessed books. The bottom navigation bar includes icons for Home, Search, Library, Notifications, and Settings, providing easy access to key app functions.
 
 Explanation of menus, buttons, icons, and other interactive components.
 ​
-![image](https://github.com/MunaDawood/project1/assets/163287310/5c7e9a28-983f-4a73-bc4b-0390c55c3aa0)
+![image](https://github.com/MunaDawood/project1/assets/163287310/7dc6a761-3583-4f8e-8f2f-96a0d5dc2e01)
 
 Notifications button: This button is used to activate notifications if you want to receive notifications of new updates in the program.
+
+![image](https://github.com/MunaDawood/project1/assets/163287310/60ff7be4-ea88-4a00-b4e9-bb50dc87b10d)
+
+It shows more options than recently viewed books
+
+![image](https://github.com/MunaDawood/project1/assets/163287310/540a6fcf-6a70-4acb-8da9-049a556728eb)
+
+shopping cart buttons allow customer to go to this page
+
+![image](https://github.com/MunaDawood/project1/assets/163287310/6bada440-920a-4c35-b179-086cbaa4b32c)
+
+![image](https://github.com/MunaDawood/project1/assets/163287310/5f6d8f04-b505-4246-9e1d-0ca7f45671a2)
 
 # Features and Functionality 
 If the customer has an account, he will log in from Login as customer, and if he does not have an account, he will create an account from create account
