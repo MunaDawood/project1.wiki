@@ -16,17 +16,26 @@ Description of the main interface elements:
 
 The mobile app interface for a book-reading or shopping platform features a personalized welcome message and a search bar at the top, allowing users to find specific books. Below, genre tabs like "Novel," "Science," "Romance," and "History" enable quick browsing, with the "Novel" tab currently selected. The main section showcases book recommendations with visible titles such as "It Ends With Us" and "The Midnight Library." A "Recently Viewed" section displays previously accessed books. The bottom navigation bar includes icons for Home, Search, Library, Notifications, and Settings, providing easy access to key app functions.
 
-Explanation of menus, buttons, icons, and other interactive components.​
+Explanation of menus, buttons, icons, and other interactive components.
+​
 ![image](https://github.com/MunaDawood/project1/assets/163287310/5c7e9a28-983f-4a73-bc4b-0390c55c3aa0)
+
 Notifications button: This button is used to activate notifications if you want to receive notifications of new updates in the program.
+
 # Features and Functionality 
 If the customer has an account, he will log in from Login as customer, and if he does not have an account, he will create an account from create account
+
 ![image](https://github.com/MunaDawood/project1/assets/163287310/7c2ebda0-f03a-4d11-bbba-5c59645a02ed)
+
 After that, this page will appear to him through which he can search for a book through the search bar, through categories, or through recently accessed books.
+
 ![image](https://github.com/MunaDawood/project1/assets/163287310/f445793c-9f45-4391-adfc-631fc46bdad4)
+
 After choosing the book, he will enter this page where he can look at its author and learn more information about him, or he can click on borrow the book or add it to the shopping cart.
 
+
 ![image](https://github.com/MunaDawood/project1/assets/163287310/07efc158-b70b-49d5-bd4d-b011e45df4b2)
+
 If he wants to buy the book, he will be moved to the shopping cart in which the book will be and he can edit it, as he can change the book or he can delete the book. If he wants the book, he will click on proceed to checkout to purchase this book.
 
 # Data Input and Output
