@@ -119,9 +119,6 @@ Dedicated Support Page: Create a dedicated page on your app specifically for cus
 * Email Address: support@gmail.com
 * Phone Number: +962 7985452589079
 
-**Online Resources**: Provide links to book reviews, author interviews, reading guides, and literary blogs for users to explore additional content related to books and authors.
-**Book Clubs**: Facilitate virtual book clubs for users to join discussions and connect with fellow book lovers.
-**Author Q&A Sessions**: Host live chats or Q&A sessions with authors to engage users and provide insights into their books and writing process.
 
 # Glossary
 Definitions of key terms and acronyms used in the user guide:
