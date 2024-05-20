@@ -12,7 +12,6 @@
 
 Description of the main interface elements:
 
-
 ![image](https://github.com/MunaDawood/project1/assets/163287310/abd1e6bb-48c1-4ef9-ad2a-0c8f36a5a1b9)
 ![image](https://github.com/MunaDawood/project1/assets/163287310/bbbf2054-0ae8-4fb2-87f8-82a1be55791b)
 ![image](https://github.com/MunaDawood/project1/assets/163287310/5fcea799-b41a-4c14-a618-0b6021241b20)
@@ -38,7 +37,7 @@ shopping cart buttons allow customer to go to this page
 
 ![image](https://github.com/MunaDawood/project1/assets/163287310/5f6d8f04-b505-4246-9e1d-0ca7f45671a2)
 
- Features and Functionality 
+# Features and Functionality 
 How to buy a book?
 
 ![image](https://github.com/MunaDawood/project1/assets/163287310/fd062b0e-c44e-4122-be7e-59209271db4e)
