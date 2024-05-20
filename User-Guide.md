@@ -49,7 +49,6 @@ shopping cart buttons allow customer to go to this page
 # Features and Functionality 
 
 * How to Sign in or create an account?
-
 ![image](https://github.com/MunaDawood/project1/assets/163287310/fd062b0e-c44e-4122-be7e-59209271db4e)
 ![image](https://github.com/MunaDawood/project1/assets/163287310/ecf2d3a4-501b-44ed-b1c2-e582deec3e43)
 ![image](https://github.com/MunaDawood/project1/assets/163287310/a0d00f53-f05a-4d46-a2b1-7484be269cf4)
@@ -60,7 +59,6 @@ shopping cart buttons allow customer to go to this page
 ![image](https://github.com/MunaDawood/project1/assets/163287310/67e27e4b-c92b-4191-9c22-632327855d8a)
 
 * How to purchase a book? 
-
 ![image](https://github.com/MunaDawood/project1/assets/163287310/6d5d6ef4-8b11-40bc-ade8-b341e1376047)
 ![image](https://github.com/MunaDawood/project1/assets/163287310/0e2c93cf-8512-461f-b528-4950448f2714)
 ![image](https://github.com/MunaDawood/project1/assets/163287310/09b55806-a8af-4e76-9208-34325e4f4e1e)
@@ -72,30 +70,27 @@ shopping cart buttons allow customer to go to this page
 ![](https://github.com/MunaDawood/project1/blob/main/Screenshot%202024-05-20%20195303.png)
 
 * How to borrow a book or know more about an author of a selected book?
-
-press this button to take you to a page to borrow it
+-press this button to take you to a page to borrow it
 ![](https://github.com/MunaDawood/project1/blob/main/Screenshot%202024-05-20%20195153.png)
 
-Read more about an author and get more from his books using this button
-
+-Read more about an author and get more from his books using this button
 ![](https://github.com/MunaDawood/project1/blob/main/Screenshot%202024-05-20%20195218.png)
 
 * How save books and where to them in your saved books list?
-
-press this button to save any book you want
+-press this button to save any book you want
 ![](https://github.com/MunaDawood/project1/blob/main/Screenshot%202024-05-20%20201656.png)
 
-then press here go to this page to find and browse them
+-then press here go to this page to find and browse them
 ![](https://github.com/MunaDawood/project1/blob/main/Screenshot%202024-05-20%20195548.png)
 
 * How to go to your profile page?
 
-press this button and then you can edit and see all your profile info 
+-press this button and then you can edit and see all your profile info 
 ![](https://github.com/MunaDawood/project1/blob/main/Screenshot%202024-05-20%20195458.png)
 
 * How to go to the setting?
 
-press this button then you can press on any option you want
+-press this button then you can press on any option you want
 ![](https://github.com/MunaDawood/project1/blob/main/Screenshot%202024-05-20%20195431.png) 
 
 # Data Input and Output
