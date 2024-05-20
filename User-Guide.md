@@ -77,33 +77,33 @@ shopping cart buttons allow customer to go to this page
 
 * How to borrow a book or know more about an author of a selected book?
 
-- press this button to take you to a page to borrow it
+press this button to take you to a page to borrow it
 
 ![](https://github.com/MunaDawood/project1/blob/main/Screenshot%202024-05-20%20195153.png)
 
-- Read more about an author and get more from his books using this button
+Read more about an author and get more from his books using this button
 
 ![](https://github.com/MunaDawood/project1/blob/main/Screenshot%202024-05-20%20195218.png)
 
 * How save books and where to them in your saved books list?
 
-- press this button to save any book you want
+press this button to save any book you want
 
 ![](https://github.com/MunaDawood/project1/blob/main/Screenshot%202024-05-20%20201656.png)
 
-- then press here go to this page to find and browse them
+then press here go to this page to find and browse them
 
 ![](https://github.com/MunaDawood/project1/blob/main/Screenshot%202024-05-20%20195548.png)
 
 * How to go to your profile page?
 
--press this button and then you can edit and see all your profile info 
+press this button and then you can edit and see all your profile info 
 
 ![](https://github.com/MunaDawood/project1/blob/main/Screenshot%202024-05-20%20195458.png)
 
 * How to go to the setting?
 
-- press this button then you can press on any option you want
+press this button then you can press on any option you want
 
 ![](https://github.com/MunaDawood/project1/blob/main/Screenshot%202024-05-20%20195431.png) 
 
