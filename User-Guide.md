@@ -12,7 +12,8 @@
 
 Description of the main interface elements:
 
-![image](https://github.com/MunaDawood/project1/assets/163287310/4bd98f5f-0f0a-4e80-a022-3a3abf928188)
+
+![image](https://github.com/MunaDawood/project1/assets/163287310/abd1e6bb-48c1-4ef9-ad2a-0c8f36a5a1b9)
 
 The mobile app interface for a book-reading or shopping platform features a personalized welcome message and a search bar at the top, allowing users to find specific books. Below, genre tabs like "Novel," "Science," "Romance," and "History" enable quick browsing, with the "Novel" tab currently selected. The main section showcases book recommendations with visible titles such as "It Ends With Us" and "The Midnight Library." A "Recently Viewed" section displays previously accessed books. The bottom navigation bar includes icons for Home, Search, Library, Notifications, and Settings, providing easy access to key app functions.
 
