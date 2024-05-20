@@ -132,7 +132,9 @@ Dedicated Support Page: We have created a dedicated page specifically for custom
 
 # Glossary of terms
 Definitions of key terms and abbreviations used in the User Guide:
+
 **Simplified interface**: We designed a clean, intuitive interface optimized for mobile devices. We used native app design patterns and navigation gestures familiar to mobile users to ensure ease of use.
+
 **Powerful Search and Filters**: We've implemented a powerful search function with auto-complete suggestions and filters to help users find books quickly.
 
 **One-Click Purchases**: We've simplified the checkout process with one-click purchases or seamless integration with mobile payment platforms like Apple Pay or Google Pay. We have reduced the number of steps required to complete the purchase process.
