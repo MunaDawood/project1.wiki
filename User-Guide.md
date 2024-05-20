@@ -2,9 +2,9 @@
 1. [Introduction](#Introduction)
 2. [User Interface Overview](#User-Interface-Overview)
 3. [Features and Functionality](#Features-and-Functionality)
-4. [Data Design](#Data-Design)
-5. [User Interface Design](#User-Interface-Design)
-5. [Use case description](#Use-case-description)
+4. [Data Input and Output](#Data-Input-and-Output)
+5. [Troubleshooting and FAQs](#Troubleshooting-and-FAQs)
+5. [Frequently asked questions and answers](#Frequently-asked-questions-and-answers)
 7. [Dependencies](#Dependencies)
 
 # Introduction
@@ -70,27 +70,27 @@ shopping cart buttons allow customer to go to this page
 ![](https://github.com/MunaDawood/project1/blob/main/Screenshot%202024-05-20%20195303.png)
 
 * How to borrow a book or know more about an author of a selected book?
--press this button to take you to a page to borrow it
+press this button to take you to a page to borrow it
 ![](https://github.com/MunaDawood/project1/blob/main/Screenshot%202024-05-20%20195153.png)
 
--Read more about an author and get more from his books using this button
+Read more about an author and get more from his books using this button
 ![](https://github.com/MunaDawood/project1/blob/main/Screenshot%202024-05-20%20195218.png)
 
 * How save books and where to them in your saved books list?
--press this button to save any book you want
+press this button to save any book you want
 ![](https://github.com/MunaDawood/project1/blob/main/Screenshot%202024-05-20%20201656.png)
 
--then press here go to this page to find and browse them
+then press here go to this page to find and browse them
 ![](https://github.com/MunaDawood/project1/blob/main/Screenshot%202024-05-20%20195548.png)
 
 * How to go to your profile page?
 
--press this button and then you can edit and see all your profile info 
+press this button and then you can edit and see all your profile info 
 ![](https://github.com/MunaDawood/project1/blob/main/Screenshot%202024-05-20%20195458.png)
 
 * How to go to the setting?
 
--press this button then you can press on any option you want
+press this button then you can press on any option you want
 ![](https://github.com/MunaDawood/project1/blob/main/Screenshot%202024-05-20%20195431.png) 
 
 # Data Input and Output
@@ -121,7 +121,7 @@ Slow App Performance:
 Issue: The app is slow or unresponsive.
 Solution: Optimize app performance by minimizing loading times, optimizing images, and using efficient coding practices. Regularly update the app to fix bugs and improve performance.
 
-* Frequently asked questions and answers:
+* Frequently asked questions and answers
 How do I create an account?
 
 Answer: To create an account, click on the "Sign Up" button on the home page. Enter your email address, choose a password, and fill in the required personal information. Then, click "create account" to complete the registration process.
