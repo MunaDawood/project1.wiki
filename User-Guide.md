@@ -4,8 +4,9 @@
 3. [Features and Functionality](#Features-and-Functionality)
 4. [Data Input and Output](#Data-Input-and-Output)
 5. [Troubleshooting and FAQs](#Troubleshooting-and-FAQs)
-5. [Frequently asked questions and answers](#Frequently-asked-questions-and-answers)
-7. [Dependencies](#Dependencies)
+6. [User Permissions and Security](#User-Permissions-and-Security)
+7. [Support and Contact Information](#Support-and-Contact-Information)
+8. [Glossary of terms](#Glossary-of-terms)
 
 # Introduction
 * Overview of the software:  
@@ -148,7 +149,7 @@ why is my book download failing?
 
 Answer: Download failures can occur due to connectivity issues or insufficient storage space on your device. Ensure you have a stable internet connection and enough storage. If the problem persists, contact customer support.
 
-#  Tips and best practices:​
+#  Tips and best practices
 *User-friendly interface: We've created a clean, intuitive interface that makes it easy for users to navigate, search for books, and complete purchases. We have also created clear classification, search filters, and an easy checkout process, which is essential to use.
 
 Mobile Optimization: We must ensure that the entire app is optimized for mobile devices, as a large portion of users access e-commerce platforms from smartphones and tablets. Responsive design and mobile-friendly features will also improve ease of use and accessibility.
@@ -162,7 +163,7 @@ Responsive Design: We made sure to optimize the app for various devices and scre
 
 High-Resolution Images and Descriptions: We have provided high-resolution images and detailed descriptions for each book.
 
-# User Permissions and Security:​
+# User Permissions and Security
 * Information on user roles and permissions:
 Customer: Regular users who can browse, purchase and manage their orders.
 Author: He is the one who writes books and then sells them.
