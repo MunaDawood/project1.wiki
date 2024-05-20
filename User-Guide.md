@@ -38,12 +38,10 @@ shopping cart buttons allow customer to go to this page
 ![image](https://github.com/MunaDawood/project1/assets/163287310/5f6d8f04-b505-4246-9e1d-0ca7f45671a2)
 
 # Features and Functionality 
-How to buy a book?
+* How to buy a book?
 
 ![image](https://github.com/MunaDawood/project1/assets/163287310/fd062b0e-c44e-4122-be7e-59209271db4e)
-
 ![image](https://github.com/MunaDawood/project1/assets/163287310/ecf2d3a4-501b-44ed-b1c2-e582deec3e43)
-
 ![image](https://github.com/MunaDawood/project1/assets/163287310/a0d00f53-f05a-4d46-a2b1-7484be269cf4)
 ![image](https://github.com/MunaDawood/project1/assets/163287310/4d876075-359b-4c60-9bce-8ec85cd1a1c6)
 ![image](https://github.com/MunaDawood/project1/assets/163287310/e1ba06a3-6f5a-4c3f-a80f-3fef0a2446da)
