@@ -38,21 +38,26 @@ shopping cart buttons allow customer to go to this page
 
 ![image](https://github.com/MunaDawood/project1/assets/163287310/5f6d8f04-b505-4246-9e1d-0ca7f45671a2)
 
-# Features and Functionality 
-If the customer has an account, he will log in from Login as customer, and if he does not have an account, he will create an account from create account
+ Features and Functionality 
+How to buy a book?
 
-![image](https://github.com/MunaDawood/project1/assets/163287310/7c2ebda0-f03a-4d11-bbba-5c59645a02ed)
+![image](https://github.com/MunaDawood/project1/assets/163287310/fd062b0e-c44e-4122-be7e-59209271db4e)
 
-After that, this page will appear to him through which he can search for a book through the search bar, through categories, or through recently accessed books.
+![image](https://github.com/MunaDawood/project1/assets/163287310/ecf2d3a4-501b-44ed-b1c2-e582deec3e43)
 
-![image](https://github.com/MunaDawood/project1/assets/163287310/f445793c-9f45-4391-adfc-631fc46bdad4)
+![image](https://github.com/MunaDawood/project1/assets/163287310/a0d00f53-f05a-4d46-a2b1-7484be269cf4)
+![image](https://github.com/MunaDawood/project1/assets/163287310/4d876075-359b-4c60-9bce-8ec85cd1a1c6)
+![image](https://github.com/MunaDawood/project1/assets/163287310/e1ba06a3-6f5a-4c3f-a80f-3fef0a2446da)
+![image](https://github.com/MunaDawood/project1/assets/163287310/1fa1fc7c-fb09-4012-a17d-4dc1dad72798)
+![image](https://github.com/MunaDawood/project1/assets/163287310/7756ec53-c0cf-42c9-a6b8-88026975b008)
+![image](https://github.com/MunaDawood/project1/assets/163287310/67e27e4b-c92b-4191-9c22-632327855d8a)
+![image](https://github.com/MunaDawood/project1/assets/163287310/6d5d6ef4-8b11-40bc-ade8-b341e1376047)
+![image](https://github.com/MunaDawood/project1/assets/163287310/0e2c93cf-8512-461f-b528-4950448f2714)
+![image](https://github.com/MunaDawood/project1/assets/163287310/09b55806-a8af-4e76-9208-34325e4f4e1e)
+![image](https://github.com/MunaDawood/project1/assets/163287310/f5ea3403-48ad-464c-9825-3cd86e643533)
+![image](https://github.com/MunaDawood/project1/assets/163287310/3618edea-ea51-4b42-b6f3-bb02236e7669)
+![image](https://github.com/MunaDawood/project1/assets/163287310/1a903b25-f8f6-450e-b29e-b0964a5338e6)
 
-After choosing the book, he will enter this page where he can look at its author and learn more information about him, or he can click on borrow the book or add it to the shopping cart.
-
-
-![image](https://github.com/MunaDawood/project1/assets/163287310/07efc158-b70b-49d5-bd4d-b011e45df4b2)
-
-If he wants to buy the book, he will be moved to the shopping cart in which the book will be and he can edit it, as he can change the book or he can delete the book. If he wants the book, he will click on proceed to checkout to purchase this book.
 
 # Data Input and Output
 
