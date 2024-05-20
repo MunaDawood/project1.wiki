@@ -9,12 +9,16 @@
  The target audience for our online bookstore includes book enthusiasts of all ages, ranging from casual readers to avid bibliophiles, looking for a convenient way to purchase books. Prerequisites for using the bookstore include basic internet browsing skills, access to an email account for account creation and communication, and a valid payment method for completing purchases. No advanced technical knowledge is required, making it accessible to everyone with a desire to explore and buy books online.
 
 # User Interface Overview
+
 Description of the main interface elements:
+
 ![image](https://github.com/MunaDawood/project1/assets/163287310/4bd98f5f-0f0a-4e80-a022-3a3abf928188)
 
 The mobile app interface for a book-reading or shopping platform features a personalized welcome message and a search bar at the top, allowing users to find specific books. Below, genre tabs like "Novel," "Science," "Romance," and "History" enable quick browsing, with the "Novel" tab currently selected. The main section showcases book recommendations with visible titles such as "It Ends With Us" and "The Midnight Library." A "Recently Viewed" section displays previously accessed books. The bottom navigation bar includes icons for Home, Search, Library, Notifications, and Settings, providing easy access to key app functions.
 
 Explanation of menus, buttons, icons, and other interactive components.​
+![image](https://github.com/MunaDawood/project1/assets/163287310/5c7e9a28-983f-4a73-bc4b-0390c55c3aa0)
+Notifications button: This button is used to activate notifications if you want to receive notifications of new updates in the program.
 # Features and Functionality 
 *
 *
