@@ -38,7 +38,7 @@ shopping cart buttons allow customer to go to this page
 ![image](https://github.com/MunaDawood/project1/assets/163287310/5f6d8f04-b505-4246-9e1d-0ca7f45671a2)
 
 # Features and Functionality 
-* How to Sign in or create an account?
+### How to Sign in or create an account?
 
 ![image](https://github.com/MunaDawood/project1/assets/163287310/fd062b0e-c44e-4122-be7e-59209271db4e)
 
@@ -56,7 +56,7 @@ shopping cart buttons allow customer to go to this page
 
 ![image](https://github.com/MunaDawood/project1/assets/163287310/67e27e4b-c92b-4191-9c22-632327855d8a)
 
-* How to purchase a book? 
+### How to purchase a book? 
 
 ![image](https://github.com/MunaDawood/project1/assets/163287310/6d5d6ef4-8b11-40bc-ade8-b341e1376047)
 
@@ -70,6 +70,15 @@ shopping cart buttons allow customer to go to this page
 
 ![image](https://github.com/MunaDawood/project1/assets/163287310/1a903b25-f8f6-450e-b29e-b0964a5338e6)
 
+### How to borrow a book or know more about an author?
+
+* press this button to take you to a page to borrow it
+![](https://github.com/MunaDawood/project1/blob/main/Screenshot%202024-05-20%20195153.png)
+
+* Read more about an author an get more from his books using this button
+![](https://github.com/MunaDawood/project1/blob/main/Screenshot%202024-05-20%20195218.png)
+
+###
 
 # Data Input and Output
 
